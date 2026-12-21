@@ -1,6 +1,6 @@
 # SKK-JISYO.sapporo
 
-札幌の地名に絞った SKK 辞書（981件、UTF-8）。
+札幌の地名に絞った SKK 辞書（995件、UTF-8）。
 
 - 日本郵便の郵便番号データ由来の `SKK-JISYO.post` から札幌市分を抽出
 - `SKK-JISYO.geo` / `SKK-JISYO.station` の札幌分を追加
